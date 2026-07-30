@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>afterhours — personal OS</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Nanum+Pen+Script&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="desktop">
+      <header class="topbar">
+        <button class="brand" aria-label="Open home">afterhours<span>_</span></button>
+        <p class="status"><i></i> everything is okay</p>
+        <div class="top-actions"><button aria-label="Toggle sound">◌</button><time>11:47 PM</time><button aria-label="Menu">☰</button></div>
+      </header>
+
+      <section class="workspace">
+        <aside class="rail" aria-label="Apps">
+          <button class="rail-item active"><b>01</b><span>home</span></button>
+          <button class="rail-item"><b>02</b><span>notes</span></button>
+          <button class="rail-item"><b>03</b><span>mixes</span></button>
+          <button class="rail-item"><b>04</b><span>things</span></button>
+          <button class="rail-item"><b>05</b><span>archive</span></button>
+        </aside>
+
+        <section class="board">
+          <div class="welcome">
+            <p class="eyebrow">THURSDAY, JULY 30</p>
+            <h1>good evening<span>.</span></h1>
+            <p>make something small and true.</p>
+          </div>
+
+          <article class="window note-window">
+            <header><span>notes.txt</span><button aria-label="Close">×</button></header>
+            <div class="paper">
+              <p>late night ideas<br />hit different.</p>
+              <span class="scribble">trust the process ♡</span>
+            </div>
+          </article>
+
+          <article class="window task-window">
+            <header><span>today</span><button aria-label="Close">×</button></header>
+            <ul class="tasks">
+              <li class="done"><button aria-label="Mark done">✓</button>make a little thing</li>
+              <li><button aria-label="Mark done"></button>write the first line</li>
+              <li><button aria-label="Mark done"></button>walk without headphones</li>
+              <li><button aria-label="Mark done"></button>save the good links</li>
+            </ul>
+            <button class="add-task">+ add a thought</button>
+          </article>
+
+          <article class="window player-window">
+            <header><span>now playing</span><button aria-label="Close">×</button></header>
+            <div class="cassette"><span>A</span><div class="reel"></div><div class="label">late night<br />mix</div><div class="reel"></div></div>
+            <div class="player-meta"><span>03:17</span><span>—</span><span>05:02</span></div>
+            <div class="controls"><button>◀◀</button><button class="play">▶</button><button>▶▶</button></div>
+          </article>
+
+          <article class="window mood-window">
+            <header><span>levels</span><button aria-label="Close">×</button></header>
+            <div class="meters">
+              <label>focus <i><b style="width: 74%"></b></i></label>
+              <label>energy <i><b style="width: 42%"></b></i></label>
+              <label>mood <i><b style="width: 86%"></b></i></label>
+            </div>
+          </article>
+        </section>
+      </section>
+      <p class="footer-note">built from little moments <span>✦</span> no cloud required</p>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
